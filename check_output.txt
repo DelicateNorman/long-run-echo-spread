@@ -1,0 +1,20 @@
+Mode 2 p 169360100743/1000000000000 outward bounds times 10^18 4660663 4660665
+Mode 2 p 21170012593/125000000000 outward bounds times 10^18 -1096699 -1096697
+Mode 2 p 17/100 outward bounds times 10^18 -3681316937840227 -3681316937840225
+Mode 3 p 17/100 outward bounds times 10^18 265309349466806323 265309349466806327
+Mode 2 p 1/4 outward bounds times 10^18 -422353311652928436 -422353311652928435
+Modes 4 to 49, lower margin exceeds 1/10, minimum at 4
+Tail at mode 50 and increasing difference passed
+All mode checks passed
+Full geometric sum under integral 2 1/8 0.2694537664016263145535
+Full geometric sum under integral 2 169360100743/1000000000000 4.660664268195902413171e-12
+Full geometric sum under integral 2 21170012593/125000000000 -1.096698340875849172755e-12
+Full geometric sum under integral 2 1/4 -0.4223533116529284354862
+Full geometric sum under integral 3 17/100 0.2653093494668063250129
+Finite chain, normalized covariance sum 0.0 16.84722222222222
+Finite chain, normalized covariance sum 0.125 15.12812762644039
+Finite chain, normalized covariance sum 0.25 14.0234375
+Finite chain, normalized covariance sum 0.75 12.4389460623794
+S lower polynomial degrees 21 21 all 484 coefficients above 3/5
+Outer edge degrees 0 41 all 42 coefficients above 1/100
+Interior polynomial degrees 123 125 all 15624 coefficients above 3/50
